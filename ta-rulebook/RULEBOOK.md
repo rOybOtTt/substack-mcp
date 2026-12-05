@@ -1,6 +1,6 @@
 # The Technical-Analysis Signal Rulebook (for agents)
 
-**Version 2.3** (2026-11-03). Adds §12: intraday trading in 20-minute windows was tested (10 pre-registered rules, 60 days of 5-minute bars, then 8 live paper windows) and **no rule beats costs**. Intraday requests get risk context only, never an intraday trade signal. The daily-bar rules (§1–§11) are unchanged.
+**Version 2.3** (2026-11-03; forward results added 2026-12-04, no rule changed). Adds §12: intraday trading in 20-minute windows was tested (10 pre-registered rules, 60 days of 5-minute bars, then 8 live paper windows) and **no rule beats costs**. Intraday requests get risk context only, never an intraday trade signal. The daily-bar rules (§1–§11) are unchanged.
 
 **Version 2.2.** v2.1.2 plus three evidence-tested additions:
 - an **earnings-risk flag (E1)**;
@@ -333,7 +333,9 @@ The rulebook is now scored forward on live data.
 - Each call is graded once its 10-, 20- and 60-day windows have passed. `paper/SCOREBOARD.md` compares realized crash rates with the expected ones above, using a binomial 95% test.
 - If a class shows `calibrated? = NO` for several consecutive weeks, re-run the evidence pipeline before trusting the numbers.
 
-The first verdicts (2026-10-30) were 23 BULLISH, 42 NO_SIGNAL and 33 BEARISH. The 10-day scores mature in mid-November 2026, the 60-day scores in late January 2027.
+The first verdicts (2026-10-30) were 23 BULLISH, 42 NO_SIGNAL and 33 BEARISH. The 60-day scores mature in late January 2027.
+
+**First forward results (as of 2026-12-04; text update, no rule changed).** 10-day outcomes for 15 call dates (1,470 calls): realized ≥ 10% drop within 10 days: BULLISH 9.2% (stated 4.0%), NO_SIGNAL 19.3% (7.2%), BEARISH 39.8% (12.7%). The class ordering held on all 15 dates; the stated levels were about 2–3× too low in a month with a market drawdown. Windows overlap and share one market episode, so this is provisional until 20 independent dates and a calmer period are in (the scoreboard marks any verdict below 20 call dates "provisional"). 20-day excess return vs SPY (5 dates): BULLISH +1.1%, NO_SIGNAL +1.7%, BEARISH +2.2%: the labels remain risk classes, not return forecasts. Agents should keep quoting the stated odds with the caveat that realized rates ran higher in this sample.
 
 ---
 
@@ -359,7 +361,7 @@ The first verdicts (2026-10-30) were 23 BULLISH, 42 NO_SIGNAL and 33 BEARISH. Th
 
 **What the live day adds.** It does not confirm or overturn the backtest; one day is ≈ 8 independent observations. It shows that execution is not the problem: free data arrive on time and the delay costs ≈ 0 on average. The problem is the edge itself: at 10–20 minute horizons the rules' gross returns are smaller than a 5 bps round trip, which matches the daily-bar finding that TA describes risk, not return.
 
-**Forward program (2026-11-04 → 2026-12-04).** Fixed in `PLAN_30D.md` before any data: the 10 rules (plus R2L, the long side of R2) are replayed every evening on that day's 5-minute bars. Fewer than 20 days is TOO EARLY; PASS needs 40 days and net t ≥ 3 with both halves positive. Results: `intraday/FORWARD_REPORT.md`. This section changes only if a rule passes.
+**Forward program result (2026-11-04 → 2026-12-04, 22 trading days, 20,135 simulated trades; protocol in `PLAN_30D.md`, details in `experiments/PROGRAM_30D_RESULTS.md`).** All rules were replayed every evening on that day's 5-minute bars. Pooled: +1.1 bps gross, **−3.9 bps net per trade**, 4 of 22 days positive. Verdicts: **NO EDGE** for the opening range (net +1.5 bps, t +0.09), VWAP trend, RSI, momentum since the open, EMA cross, sharp-move reversal, its long side, same-time-of-day and the last-half-hour rule; the buy-SPY control also −5.7. SPY lead-lag had 18 of the 20 days needed and is still TOO EARLY (net −0.6 bps). No rule was a CANDIDATE, so none continues to the 40-day bar. The replay uses final volume, so VWAP and opening-range numbers are, if anything, optimistic.
 
 **Reopen only if** a rule shows net t ≥ 3 over ≥ 40 forward days, or costs fall below ≈ 1 bp per side *and* a rule's gross edge exceeds them in both halves of a new sample.
 

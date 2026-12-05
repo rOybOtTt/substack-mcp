@@ -1,5 +1,7 @@
 # 30-day improvement program (2026-11-04 → 2026-12-04)
 
+**Status: completed 2026-12-04.** Results: `experiments/PROGRAM_30D_RESULTS.md`.
+
 Written on 2026-11-04 **before any forward data exists**. Anything not in this file, or decided after seeing forward
 data, is exploratory and is labelled so. The rulebook (v2.3) changes only through the gates below.
 
