@@ -1,6 +1,6 @@
 # Paper-trading scoreboard (rulebook v2.3)
 
-Journal: 2646 verdicts, 27 trading days (2026-10-30 → 2026-12-08), 98 symbols. Updated 2026-12-08 23:24 UTC.
+Journal: 2744 verdicts, 28 trading days (2026-10-30 → 2026-12-09), 98 symbols. Updated 2026-12-09 23:24 UTC.
 
 Each call is graded once its window has passed (entry = next open). 'Expected' is the rulebook's
 stated probability; 'calibrated?' tests realized vs expected at 95% (binomial). The test treats calls as
@@ -19,24 +19,24 @@ dates, and fewer than that is shown as 'provisional'.
 
 | Class | matured calls | call dates | realized | expected | calibrated? | mean excess vs SPY |
 |---|---|---|---|---|---|---|
-| BULLISH | 411 | 17 | 8.3% | 4.0% | NO (provisional, 17 dates) | +1.37% |
-| NO_SIGNAL | 695 | 17 | 17.4% | 7.2% | NO (provisional, 17 dates) | +0.95% |
-| BEARISH | 560 | 17 | 36.2% | 12.7% | NO (provisional, 17 dates) | +0.38% |
+| BULLISH | 431 | 18 | 7.9% | 4.0% | NO (provisional, 18 dates) | +1.23% |
+| NO_SIGNAL | 735 | 18 | 16.6% | 7.2% | NO (provisional, 18 dates) | +0.87% |
+| BEARISH | 598 | 18 | 33.9% | 12.7% | NO (provisional, 18 dates) | +0.69% |
 
 ## 20-day excess return vs SPY by class (expected ≈ 0: the rulebook claims risk, not alpha)
 
 | Class | n | mean | median | share beating SPY |
 |---|---|---|---|---|
-| BULLISH | 162 | +1.54% | +1.75% | 64% |
-| NO_SIGNAL | 301 | +1.95% | +3.07% | 72% |
-| BEARISH | 223 | +1.32% | +1.29% | 59% |
+| BULLISH | 190 | +1.86% | +1.96% | 67% |
+| NO_SIGNAL | 338 | +2.00% | +3.14% | 72% |
+| BEARISH | 256 | +1.08% | +1.09% | 57% |
 
-## Latest verdicts (2026-12-08)
+## Latest verdicts (2026-12-09)
 
 | Symbol | Signal | Row | Health | Timing | Risk | Earnings ≤10d | Warnings |
 |---|---|---|---|---|---|---|---|
 | NASDAQ:APP | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
-| NASDAQ:AVGO | BEARISH | D2 | BROKEN | NORMAL | HIGH | True | E1: earnings in 1 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
+| NASDAQ:AVGO | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:BKNG | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:CEG | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:COIN | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
@@ -45,7 +45,6 @@ dates, and fewer than that is shown as 'provisional'.
 | NASDAQ:HOOD | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:INTC | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:MRVL | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
-| NASDAQ:MU | BEARISH | D2 | BROKEN | NORMAL | HIGH | True | E1: earnings in 7 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
 | NASDAQ:NFLX | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:NVDA | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NASDAQ:PEP | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
@@ -64,7 +63,7 @@ dates, and fewer than that is shown as 'provisional'.
 | NYSE:GS | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NYSE:MLM | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NYSE:NEE | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
-| NYSE:NKE | BEARISH | D2 | BROKEN | NORMAL | HIGH | True | E1: earnings in 7 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
+| NYSE:NKE | BEARISH | D2 | BROKEN | NORMAL | HIGH | True | E1: earnings in 6 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
 | NYSE:O | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NYSE:PCG | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
 | NYSE:PLD | BEARISH | D2 | BROKEN | NORMAL | HIGH | False |  |
@@ -77,11 +76,12 @@ dates, and fewer than that is shown as 'provisional'.
 | NASDAQ:AAPL | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NASDAQ:AMGN | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NASDAQ:AMZN | BULLISH | D3 | HEALTHY | NORMAL | NORMAL | False |  |
-| NASDAQ:COST | BULLISH | D3 | HEALTHY | NORMAL | NORMAL | True | E1: earnings in 2 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
+| NASDAQ:COST | BULLISH | D3 | HEALTHY | NORMAL | NORMAL | True | E1: earnings in 1 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
 | NASDAQ:LIN | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NASDAQ:MDLZ | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NASDAQ:MRNA | BULLISH | D3 | HEALTHY | NORMAL | NORMAL | False |  |
 | NASDAQ:WMT | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
+| NASDAQ:XEL | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:ABBV | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:AMT | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:BRK.B | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
@@ -89,13 +89,16 @@ dates, and fewer than that is shown as 'provisional'.
 | NYSE:DUK | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:ECL | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:JNJ | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
+| NYSE:KO | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:LLY | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
-| NYSE:MA | BULLISH | D3 | HEALTHY | NORMAL | LOW | False | A3: close is the 52-week closing high - prefer a pullback entry over buying the breakout b |
+| NYSE:MA | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:MO | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:MRK | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:NUE | BULLISH | D3 | HEALTHY | NORMAL | NORMAL | False |  |
 | NYSE:PFE | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
-| NYSE:TGT | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
+| NYSE:PG | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
+| NYSE:RTX | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
+| NYSE:TGT | BULLISH | D3 | HEALTHY | NORMAL | NORMAL | False |  |
 | NYSE:TMO | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
 | NYSE:V | BULLISH | D3 | HEALTHY | NORMAL | LOW | False | A3: close is the 52-week closing high - prefer a pullback entry over buying the breakout b |
 | NYSE:WELL | BULLISH | D3 | HEALTHY | NORMAL | LOW | False |  |
@@ -105,7 +108,7 @@ dates, and fewer than that is shown as 'provisional'.
 | NASDAQ:EXC | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NASDAQ:META | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NASDAQ:MSFT | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
-| NASDAQ:XEL | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
+| NASDAQ:MU | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | True | E1: earnings in 6 trading days - short-term crash risk ~2-3x higher (P(>=10% drop in 10d)  |
 | NYSE:C | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:CBRE | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:CF | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
@@ -115,22 +118,19 @@ dates, and fewer than that is shown as 'provisional'.
 | NYSE:GE | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:HD | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:JPM | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
-| NYSE:KO | NO_SIGNAL | D4 | HEALTHY | EXTENDED | NORMAL | False |  |
 | NYSE:MCD | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:MPC | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:NEM | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:OXY | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
-| NYSE:PG | NO_SIGNAL | D4 | HEALTHY | EXTENDED | NORMAL | False |  |
 | NYSE:PM | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:PSX | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
-| NYSE:RTX | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:SHW | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:SO | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:UNH | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:VLO | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:VMRK | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:VTR | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
-| NYSE:VZ | NO_SIGNAL | D6 | NEUTRAL | EXTENDED | NORMAL | False |  |
+| NYSE:VZ | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:WMB | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 | NYSE:XOM | NO_SIGNAL | D6 | NEUTRAL | NORMAL | NORMAL | False |  |
 
