@@ -1,4 +1,4 @@
-# Intraday forward test (replay) - 37 trading days (2026-11-04 to 2026-12-28)
+# Intraday forward test (replay) - 38 trading days (2026-11-04 to 2026-12-29)
 
 Rules frozen at RULEBOOK v2.3 plus the forward-only hypothesis R2L. $1,000 per trade, 2.5 bps per side, windows xx:35-xx:55
 (hours 9-15). Verdict bars (PLAN_30D.md): CANDIDATE = >= 20 days, gross t >= 2 and net mean > 0; PASS = >= 40 days, net t >= 3
@@ -6,17 +6,17 @@ and both halves positive. Fewer than 20 days is TOO EARLY, whatever the numbers 
 
 | Rule | Days | Trades | Gross bps | Net bps | t gross | t net | Hit rate | P&L | 60-day backtest net | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R3_orb | 37 | 728 | +6.40 | +1.40 | +1.81 | -0.30 | 46% | +102 | -6.02 | NO EDGE |
+| R3_orb | 38 | 729 | +6.43 | +1.43 | +2.05 | -0.04 | 46% | +105 | -6.02 | CANDIDATE |
 | R7_lead_lag | 27 | 1,813 | +4.12 | -0.88 | +1.63 | -0.41 | 44% | -160 | +18.31 | NO EDGE |
-| R1_vwap_trend | 37 | 11,785 | +2.06 | -2.94 | +1.44 | -1.49 | 42% | -3,459 | -4.99 | NO EDGE |
-| R8_rsi | 37 | 2,836 | +0.57 | -4.43 | +0.52 | -0.65 | 48% | -1,255 | -5.20 | NO EDGE |
-| C0_spy_long | 37 | 251 | +0.83 | -4.17 | +0.48 | -2.07 | 40% | -105 | -5.10 | NO EDGE |
-| R5_xs_momentum | 37 | 2,530 | +0.72 | -4.28 | +0.32 | -2.05 | 45% | -1,082 | -3.82 | NO EDGE |
-| R2_reversal | 36 | 657 | +0.54 | -4.46 | -0.01 | -1.73 | 47% | -293 | -4.43 | NO EDGE |
-| R9_ema_cross | 37 | 2,823 | -0.23 | -5.23 | -0.36 | -4.85 | 39% | -1,478 | -3.90 | NO EDGE |
-| R6_periodicity | 37 | 9,562 | -0.34 | -5.34 | -0.43 | -4.43 | 43% | -5,108 | -4.21 | NO EDGE |
+| R1_vwap_trend | 38 | 12,100 | +1.84 | -3.16 | +1.32 | -1.66 | 41% | -3,818 | -4.99 | NO EDGE |
+| R8_rsi | 38 | 2,912 | +0.57 | -4.43 | +0.52 | -0.68 | 48% | -1,291 | -5.20 | NO EDGE |
+| C0_spy_long | 38 | 258 | +0.80 | -4.20 | +0.48 | -2.14 | 39% | -108 | -5.10 | NO EDGE |
+| R5_xs_momentum | 38 | 2,600 | +0.57 | -4.43 | +0.26 | -2.17 | 45% | -1,152 | -3.82 | NO EDGE |
+| R2_reversal | 37 | 658 | +0.54 | -4.46 | +0.02 | -1.74 | 47% | -293 | -4.43 | NO EDGE |
+| R9_ema_cross | 38 | 2,890 | -0.26 | -5.26 | -0.39 | -5.00 | 39% | -1,520 | -3.90 | NO EDGE |
+| R6_periodicity | 38 | 9,828 | -0.29 | -5.29 | -0.40 | -4.50 | 43% | -5,198 | -4.21 | NO EDGE |
 | R2L_reversal_long | 33 | 256 | -2.91 | -7.91 | -0.86 | -1.55 | 45% | -202 | n/a | NO EDGE |
-| R4_mkt_momentum | 35 | 70 | -4.85 | -9.85 | -1.22 | -2.48 | 30% | -69 | -6.10 | NO EDGE |
+| R4_mkt_momentum | 36 | 72 | -4.42 | -9.42 | -1.14 | -2.42 | 32% | -68 | -6.10 | NO EDGE |
 
 ## By day
 
@@ -59,6 +59,7 @@ and both halves positive. Fewer than 20 days is TOO EARLY, whatever the numbers 
 | 2026-12-23 | 879 | -3.72 | -327 |
 | 2026-12-24 | 441 | -5.69 | -251 |
 | 2026-12-28 | 830 | -8.17 | -678 |
+| 2026-12-29 | 805 | -7.40 | -596 |
 
 ## Rules
 
