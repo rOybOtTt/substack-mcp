@@ -1,6 +1,6 @@
 # Paper-trading scoreboard (rulebook v2.3)
 
-Journal: 4214 verdicts, 43 trading days (2026-10-30 → 2026-12-31), 98 symbols. Updated 2026-12-31 23:24 UTC.
+Journal: 4214 verdicts, 43 trading days (2026-10-30 → 2026-12-31), 98 symbols. Updated 2027-01-01 23:24 UTC.
 
 Each call is graded once its window has passed (entry = next open). 'Expected' is the rulebook's
 stated probability; 'calibrated?' tests realized vs expected at 95% (binomial). The test treats calls as
@@ -29,7 +29,7 @@ dates, and fewer than that is shown as 'provisional'.
 |---|---|---|---|---|
 | BULLISH | 551 | +0.97% | +1.19% | 58% |
 | NO_SIGNAL | 923 | +0.74% | +1.49% | 57% |
-| BEARISH | 780 | +2.00% | +1.03% | 57% |
+| BEARISH | 780 | +2.00% | +1.04% | 57% |
 
 ## Latest verdicts (2026-12-31)
 
